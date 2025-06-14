@@ -1,0 +1,8 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=devlog
+POSTGRES_USER=jquDQpbOUiJLyLZGMsNJMhzyiOcgpOLk
+POSTGRES_PASSWORD=F19BKQqkcNhwiirtNFREhD8IyNZGV1cB6KJCxJ5BA1W6NBNuu4efHZ0IfLFZNNVf
+DATABASE_URL=postgres://jquDQpbOUiJLyLZGMsNJMhzyiOcgpOLk:F19BKQqkcNhwiirtNFREhD8IyNZGV1cB6KJCxJ5BA1W6NBNuu4efHZ0IfLFZNNVf@postgres:5432/devlog
